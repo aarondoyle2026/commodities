@@ -462,6 +462,13 @@
   "reason": "Palladium dropped significantly as profit-taking and a sharp downward correction in record-high gold and silver prices spilled over into the broader metals complex."
  },
  {
+  "key": "palladium",
+  "date": "2026-12-02",
+  "change_pct": 9.71,
+  "title": "Technical rebound despite strong dollar",
+  "reason": "Palladium surged nearly 10% in a volatile trading session driven by short-covering and technical buying, even as a strong US dollar capped broader metals gains and supply concerns lingered."
+ },
+ {
   "key": "platinum",
   "date": "2000-04-24",
   "change_pct": 13.56,
