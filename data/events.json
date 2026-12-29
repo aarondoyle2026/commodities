@@ -378,6 +378,13 @@
   "reason": "Natural gas prices surged due to forecasts of a cold snap in Europe that intensified supply shortage fears, alongside a rebound in US markets after recent declines."
  },
  {
+  "key": "natgas",
+  "date": "2026-12-28",
+  "change_pct": -20.85,
+  "title": "Warm weather and inventory surplus",
+  "reason": "Natural gas futures plunged due to forecasts of above-normal US winter temperatures, slow stock draws, and a large storage surplus."
+ },
+ {
   "key": "palladium",
   "date": "2000-02-22",
   "change_pct": 16.48,

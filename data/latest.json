@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-26T02:34:21.170801+00:00",
- "eurusd": 1.067463755607605,
+ "updated": "2026-12-29T04:22:56.320458+00:00",
+ "eurusd": 1.0667804479599,
  "items": [
   {
    "key": "gold",
    "name": "Gold",
    "unit": "oz",
    "group": "Precious metals",
-   "usd": 3646.7,
-   "eur": 3416.2284,
-   "change_pct": 0.78
+   "usd": 3625.7,
+   "eur": 3398.7312,
+   "change_pct": -0.58
   },
   {
    "key": "silver",
    "name": "Silver",
    "unit": "oz",
    "group": "Precious metals",
-   "usd": 42.424,
-   "eur": 39.7428,
-   "change_pct": 2.32
+   "usd": 42.695,
+   "eur": 40.0223,
+   "change_pct": 0.64
   },
   {
    "key": "platinum",
    "name": "Platinum",
    "unit": "oz",
    "group": "Precious metals",
-   "usd": 1378.9,
-   "eur": 1291.7535,
-   "change_pct": 2.6
+   "usd": 1407.0,
+   "eur": 1318.9218,
+   "change_pct": 2.04
   },
   {
    "key": "palladium",
    "name": "Palladium",
    "unit": "oz",
    "group": "Precious metals",
-   "usd": 920.6,
-   "eur": 862.418,
-   "change_pct": 1.43
+   "usd": 942.0,
+   "eur": 883.0308,
+   "change_pct": 2.32
   },
   {
    "key": "copper",
    "name": "Copper",
    "unit": "lb",
    "group": "Industrial metals",
-   "usd": 5.455,
-   "eur": 5.1102,
-   "change_pct": 0.81
+   "usd": 5.493,
+   "eur": 5.1491,
+   "change_pct": 0.7
   },
   {
    "key": "brent",
    "name": "Brent Crude",
    "unit": "bbl",
    "group": "Energy",
-   "usd": 90.8,
-   "eur": 85.0614,
-   "change_pct": 0.17
+   "usd": 89.08,
+   "eur": 83.5036,
+   "change_pct": -1.89
   },
   {
    "key": "wti",
@@ -62,17 +62,17 @@
    "unit": "bbl",
    "group": "Energy",
    "usd": 80.93,
-   "eur": 75.8152,
-   "change_pct": -0.44
+   "eur": 75.8638,
+   "change_pct": 0.0
   },
   {
    "key": "natgas",
    "name": "Natural Gas",
    "unit": "MMBtu",
    "group": "Energy",
-   "usd": 3.444,
-   "eur": 3.2263,
-   "change_pct": -2.79
+   "usd": 2.726,
+   "eur": 2.5554,
+   "change_pct": -20.85
   }
  ]
 }
