@@ -182,6 +182,13 @@
   "reason": "Copper crashed 22% after President Trump signed the 50% tariff but crucially excluded refined copper metal from the final levy."
  },
  {
+  "key": "copper",
+  "date": "2026-12-31",
+  "change_pct": 10.92,
+  "title": "US Imposes 15% Tariff on Copper",
+  "reason": "Copper futures surged after the U.S. announced a 15% tariff on imported refined copper. The policy sparked concerns over immediate supply tightness and drove a sharp rally across global metals markets."
+ },
+ {
   "key": "gold",
   "date": "2001-09-14",
   "change_pct": 6.85,
