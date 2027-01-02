@@ -1,26 +1,27 @@
 {
- "date": "2027-01-01",
- "headline": "Tariffs and Iran tensions drive commodities higher to end 2026",
+ "date": "2027-01-02",
+ "headline": "Commodity Markets Surge on Copper Tariffs and Middle East Strikes",
  "paragraphs": [
-  "Copper prices soared 10.92 percent globally after the US imposed a 15 percent tariff on refined metal. Oil surged significantly with Brent up 3.71 percent and WTI up 5.61 percent, driven by reports that the US is weighing new strikes on Iran. Precious metals closed the year with strong daily gains despite an overall annual slump, as gold rose 1.56 percent amid ongoing Fed rate hike fears and Iran war pressures, silver climbed 5.63 percent, platinum added 5.20 percent, and palladium jumped 7.48 percent. Natural gas fell 1.86 percent, capping a steep weekly drop of 21.69 percent due to robust storage, a holiday surplus, and warm US weather.",
-  "The euro traded at 1.0552 against the US dollar, influencing Irish import costs for dollar-denominated commodities."
+  "Copper led market moves with a 10.11% surge to EUR 5.64 per lb after the US introduced a 15% tariff on copper imports, threatening global supplies. In precious metals, palladium jumped 6.79% to EUR 892.13, though the direct cause is unclear in recent news. Platinum advanced 6.25% to EUR 1382.82, supported by bullish multi-year forecasts pointing to substantial upside.",
+  "WTI crude climbed 5.91% to EUR 76.31 as US and Israeli strikes on Iran raised supply disruption risks. Silver gained 5.38% to EUR 40.05, though clear short-term triggers are absent from reports. Brent crude also advanced on Iranian conflict concerns, rising 3.79% to EUR 85.24.",
+  "Natural gas slipped 2.15% to EUR 2.54 per MMBtu, extending a steep 21.92% weekly slump, with the specific driver behind the sharp selloff unclear from available headlines. Finally, gold increased 1.79% to EUR 3394.03 per oz as lower price levels spurred buying across India and China."
  ],
  "sources": [
   {
-   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5"
+   "title": "Gold price dip spurs buying in India and China - Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5"
   },
   {
-   "title": "Oil prices surge 6% amid reports US is weighing new Iran strikes - The Irish Times",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzNQT21MTm9pdDJPd0txdU80WXhVaDZaOUZPVFMzanFZUEhaOXFkZjN0eTA5bFZNaEo3WXZPY2ZZeEtYY01JZkdmVTRjWVMzZW9URVcxYWNFenNXMU5fS2xDSVFzTkFyM2t0cExSa002cS1pZHRyZXhQRTJHUVdvN3k5blVOSGNzaDlHX3FkeUNNVEVOazB5bmN0bWRyNl9hdU1IZWRLYlFfd0t1UHpsaFdubkNxbGJJMnc?oc=5"
+   "title": "UBS Sets 2027 Precious Metals Outlook With Gold at $5,000, Silver at $90 and Platinum at $1,900 - Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHF2LWZqNHRseG5mc2VjWmRqaTJxbFRCVXVNbFhDSERBMk9uLXBKT0d3Rm1fOG9RaUZPV3RJMkZNNkdzZnFSSlR1NFpWMkZvOU4tN1JWaVVpWjVsMjE1bFVmTzN4TThDTk9IWHJWNUJvVERUemZrWkRBNm5WbVRGMVFMUE0?oc=5"
   },
   {
-   "title": "Robust Storage and Warm US Weather Push Nat-Gas Prices Lower - Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1piZDBZcU1NNnp3aTFWOHJiR293WkZ5amlKLUFDZVhPd2FGTWFnOXJTb0hQMFpVeXVCUEMzbUZiY05JdTkwR19uLUdmUERsdnp3M05ERng1QVV4YlpGaXdfUUxKN1BmYk1SNGM2Q2xPQXFjREdMNndSUnRFeVZsczZHdmprUWF6UmpFa0MwTlNCdGRGWWdv?oc=5"
+   "title": "Trump imposes 15% copper tariffs, sending global prices higher and threatening supply - https://internationalfinance.com/",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWI2VzFDVGE5R214cEs0MGpwOGVzb1VtbE40aFF0U2kybmJHU3lyRFYyLUpXVnlEU0sxR1VXQ3ppMGJKWGduLVYxeXUzbHl0a1NzcFZVR0ZReXJZVWFTajRRVFp6TmFBZFdWS1MzSnpRQVlQNWM0eWd2LWdaMjh0ZFplRXNZRmVEY1ZvbVVUNHg0UmZ2T1N6MGloV1hVeTRSXzMtck0xV1Y4aFY1MWVDajZKSXdCRGx4QktQR3dlaDVjamlh?oc=5"
   },
   {
-   "title": "Texas Natural Gas Cash Prices Sink Below $1 as Holiday Surplus Looms - Natural Gas Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDJOdnB2UXB1UENabGV4LWxfTTVWYk5fQ2c4UUtDNnluRU9qc0xMWk56WkxxUlQ5RjZBeC1xOHdOV3hRbkl6YUIyRDJHV0ZONmd4M2xDM2FUZkdqbHJROG4tbmFaam81VnBWYXRQeE9BNm10aUExeUVqaXJFRV9kSmZXV3RQcHh2RWFBcUlFZVltVmp0TTRYQzJFc09BWHczQU4w?oc=5"
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5"
   }
  ]
 }
